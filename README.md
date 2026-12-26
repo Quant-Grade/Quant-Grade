@@ -1,76 +1,30 @@
-<p align="center">
-  <strong>🐻 Quant-Grade</strong><br/>
-  <em>Crypto telemetry, market-memory engines, and AI-assisted market context systems.</em>
-</p>
+![Quant-Grade by RaveBear. An engraved grizzly crosses a mountain ridge at sunset.](art/quant-grade.png)
 
-<p align="center">
-  🐻 Market context, not blind signals. Replay before claims. Policy gates before output.
-</p>
+I’m RaveBear. I design AI systems and study crypto markets. I also work on a factory floor, which probably explains why my favorite question is **“What happens when it breaks halfway through?”**
 
----
+A collector misses two minutes. An agent finishes a task but its test times out. A player opens a door and never gets the reply. I build software that can tell me what happened and what’s safe to do next.
 
-# Quant-Grade
+## Start here
 
-**Crypto market-data infrastructure, deterministic market-memory systems, and AI-assisted market context tooling.**
+| Project | The engineering problem |
+| --- | --- |
+| [CandleForge](projects/candleforge.md) | A successful download left a hole in the chart. Which minutes should we ask for again? |
+| [Whale Intelligence](projects/whale-intelligence.md) | Two reports describe one transfer. How do we preserve the correction without counting it twice? |
+| [Paper 100](projects/paper-100.md) | A hundred simulated accounts lost money in aggregate. Can we trace the result back to each decision? |
+| [Agent Foundation](projects/agent-foundation.md) | How do we give a new agent the team’s tools while keeping everyone’s history separate? |
+| [CubForge](projects/cubforge.md) | A lost reply should never turn “open the door” into “close it again.” |
 
-I build local-first research systems for crypto telemetry, replay, policy-gated intelligence, RAG workflows, and Discord-native market context.
+**[Explore all 25 illustrated case studies →](projects/README.md)**
 
----
+## Public code
 
-## Current Focus
+- **[Market Desk](https://github.com/Quant-Grade/Quant-Grade-Market-Desk)** · Trace a report from market measurements to an optional local AI draft and a delivery decision.
+- **[BTC minute collector](https://github.com/Quant-Grade/btc_1m_ohclv_WS)** · Follow an OKX candle from live updates to a finalized record, then check for gaps.
 
-- Deterministic OHLCV / market-memory engines
-- Local LLM market-report pipelines
-- Policy-gated Discord market desks
-- Replay-safe crypto telemetry systems
-- RAG-assisted research and audit loops
-- Non-signal market intelligence tooling
+## A replay problem I keep coming back to
 
----
+![Two price paths have the same open and close but visit the high and low in opposite order.](art/auction-atlas.svg)
 
-## Core Principles
+If a candle touches both boundaries, the order matters. A finished chart can hide the one detail the experiment needs. [See the Auction Atlas example](projects/auction-atlas.md).
 
-- **Market context, not blind signals**
-- **Replay before claims**
-- **Policy gates before output**
-- **Local-first where possible**
-- **No financial advice**
-- **No fake certainty**
-- **No secret leakage**
-- **No live dispatch without explicit operator control**
-
----
-
-## Active Systems
-
-### Quant-Grade Market Desk
-
-Discord-native AI market context pipeline for structured crypto intelligence, risk-aware reports, policy-gated LLM summaries, and controlled delivery.
-
-### Quant-Grade Market Memory Engine
-
-Deterministic crypto market-memory engine for OHLCV replay, AMT-style structure tracking, Decimal-safe price logic, and reproducible research workflows.
-
-### Ravebear Battlefield Data Engine
-
-Local crypto market-data engine for public exchange feeds, Parquet/DuckDB storage, REST gap recovery, verification, and evidence-backed alert preparation.
-
----
-
-## Build Lane
-
-`Python` · `PostgreSQL` · `SQLite` · `DuckDB` · `Parquet` · `Local LLMs` · `RAG` · `Discord Bots` · `Market Data` · `Replay Systems` · `Crypto Telemetry`
-
----
-
-## Operating Rule
-
-I do not build signal rooms.
-
-I build systems that force market data, AI outputs, and human decisions through structure, uncertainty, and verification first.
-
----
-
-<p align="center">
-  Built by Ravebear · Quant-Grade
-</p>
+The case studies explain the designs and selected historical experiments. The illustrations use examples in place of live screens. Private implementations and datasets stay off this page.

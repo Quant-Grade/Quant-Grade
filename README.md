@@ -24,6 +24,8 @@ Each page includes a diagram, an engineering decision and a small example you ca
 
 ### Market data and on-chain research
 
+[![CandleForge groups three missing minutes into two repair requests.](https://raw.githubusercontent.com/Quant-Grade/Quant-Grade/main/art/candleforge-repair.svg)](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/candleforge.md)
+
 | Project | Inside the build |
 | --- | --- |
 | [CandleForge](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/candleforge.md) | Find two missing minutes hidden inside a successful download. |
@@ -60,6 +62,8 @@ Each page includes a diagram, an engineering decision and a small example you ca
 | [NOVA Workshop](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/nova-workshop.md) | Turn a recurring failure into a test the next builder can run. |
 
 ### Local software, games and publishing
+
+[![CubForge chooses a tree when the player is equally close to two resources.](https://raw.githubusercontent.com/Quant-Grade/Quant-Grade/main/art/cubforge-choice.svg)](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/cubforge.md)
 
 | Project | Inside the build |
 | --- | --- |

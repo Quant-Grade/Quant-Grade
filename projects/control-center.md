@@ -24,6 +24,10 @@ A missing reference leaves the assessment unknown. A failed required check can b
 
 Each pane has a time budget. A slow scan may end before all sources are visible. The refresh history and abandoned-scan indicators help distinguish an uneventful period from a failed observation. A silent worker may still own a valid run window, so the display alone cannot justify starting a second worker.
 
+## A folder can outlive the worker
+
+An interrupted worker can leave a directory that looks exactly like an open assignment. The console checks whether the owning process is still alive before calling that assignment open. A sealed result remains sealed after the process exits. If the directory cannot be read, the console reports an unknown state. These cases call for different responses from the person on shift.
+
 ## Try the example
 
 Hold the same checks constant and vary the evidence source. A rehearsal should never look like a live observation. This standalone Python example uses sample inputs and runs offline.

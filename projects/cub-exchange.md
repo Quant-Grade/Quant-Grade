@@ -24,6 +24,10 @@ The recovery reader examines rounds in descending order. A missing confirmation 
 
 A handoff can pass through a queue, arrive at the receiving side and get acknowledged before the assigned agent ever acts on it. Each observation answers a different question. The archived materials also describe more than one receipt format. Two records with similar filenames cannot be assumed interchangeable.
 
+## The sentence that changes the handoff
+
+“I observed the repair” and “I will repair it” put different obligations on the next shift. A draft checker looks for first-person commitments and separates them from descriptions of somebody else’s work. It also flags slang inside sentences carrying evidence. I want room for personality in team chat and a precise record when someone takes responsibility. A wording check can flag ambiguity. Only the recipient can confirm what they accepted.
+
 ## Try the example
 
 Walk backward through three synthetic rounds. The newest is incomplete, the second is inconsistent and the oldest is usable. This standalone Python example uses sample inputs and runs offline.

@@ -12,16 +12,16 @@ I start with a failure I can reproduce. A gap in a chart, a reply that never cam
 
 ## How to read the evidence
 
-The studies draw on project packages, selected source files and recorded experiments. The source column identifies the material behind each design. A snapshot describes the documented build at that point. Historical counts belong to individual experiments. The linked Python examples use small, self-contained inputs so you can inspect a rule without access to a running service.
+The studies draw on project packages, selected source files and recorded experiments. The source column identifies the material behind each design. The implementation notes describe selected code paths and design records. They do not establish the current health of a deployed system. Historical counts belong to individual experiments. The linked Python examples use small, self-contained inputs so you can inspect a rule without access to a running service.
 
 ## Market data and on-chain research
 
 | Project | Engineering question or finding | Source |
 | --- | --- | --- |
-| [CandleForge](candleforge.md) | Download the holes, then prove they closed | Project snapshot |
+| [CandleForge](candleforge.md) | Download the holes, then prove they closed | Source and notes |
 | [CryptoSystems](cryptosystems.md) | A correction has two clocks | Source and notes |
 | [API Registry & Level 2 Order Book](order-book.md) | Two different jobs behind a market feed | Source and notes |
-| [Whale Intelligence](whale-intelligence.md) | One transaction, several accounts of it | Project snapshot |
+| [Whale Intelligence](whale-intelligence.md) | One transaction, several accounts of it | Source and notes |
 
 ## Quantitative experiments
 
@@ -44,19 +44,19 @@ The studies draw on project packages, selected source files and recorded experim
 | [Memory Ready](memory-ready.md) | How a correction survives a restart | Source and notes |
 | [Builder Agent](builder-agent.md) | The test ended. Did it pass? | Source and notes |
 | [Intelligence Refinery](intelligence-refinery.md) | Finding a fix is only the first half of reuse | Design records |
-| [Cub Team](cub-team.md) | Who signs off on which version? | Project snapshot |
-| [Cub Exchange · Cubs Meet Up](cub-exchange.md) | How two workers share one handoff | Project snapshot |
-| [Mission Control Kernel](mission-control.md) | A correct refusal can be a passing result | Project snapshot |
-| [RaveBear Control Center](control-center.md) | What the operator sees when evidence is missing | Project snapshot |
-| [Cub Snapshot](cub-snapshot.md) | A useful briefing should know when to leave something out | Project snapshot |
-| [NOVA Workshop](nova-workshop.md) | A reusable answer to a recurring bug | Project snapshot |
+| [Cub Team](cub-team.md) | Who signs off on which version? | Source and notes |
+| [Cub Exchange · Cubs Meet Up](cub-exchange.md) | How two workers share one handoff | Source and notes |
+| [Mission Control Kernel](mission-control.md) | A correct refusal can be a passing result | Test and recovery records |
+| [RaveBear Control Center](control-center.md) | What the operator sees when evidence is missing | Source and notes |
+| [Cub Snapshot](cub-snapshot.md) | A useful briefing should know when to leave something out | Source and notes |
+| [NOVA Workshop](nova-workshop.md) | A reusable answer to a recurring bug | Engineering notes |
 
 ## Local software, games and publishing
 
 | Project | Engineering question or finding | Source |
 | --- | --- | --- |
 | [Customer-Owned AI · Business Workflows](local-ai.md) | What a pilot has to earn | Design records |
-| [CubForge](cubforge.md) | A shared world has to remember what happened | Project snapshot |
+| [CubForge](cubforge.md) | A shared world has to remember what happened | Source and notes |
 | [NOVA Frontier](nova-frontier.md) | The renderer passed. The person still walked through the wall. | Design records |
-| [Cub Social Crew](social-crew.md) | Three editorial roles, three different standards of evidence | Project snapshot |
+| [Cub Social Crew](social-crew.md) | Three editorial roles, three different standards of evidence | Source and notes |
 | [Quant-Grade Ecosystem](quant-grade.md) | How a finding earns a place in the field guide | Design records |

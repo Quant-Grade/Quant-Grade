@@ -24,6 +24,10 @@ An interrupted run makes the distinction concrete. All 244 recorded terminal dec
 
 A stored request can show that an attempt began without establishing its external effect. A complete request and response can support replay. A partial record needs reconciliation. Automatically repeating an uncertain action risks duplicating the effect the controller was supposed to govern.
 
+## What survived the interruption
+
+The endurance record covers roughly 19½ hours. At each of three cold restarts the controller rebuilt its state and the recorded fingerprint stayed the same. The run ended on a storage error while opening the database for logging. The final review accepted the isolated recovery behavior for the initial use case and left multi-day storage growth unresolved. That distinction is why I keep the interruption in the results.
+
 ## Try the example
 
 Group three synthetic results under two scenario IDs. Count matched decisions separately from the planned scenarios. This standalone Python example uses sample inputs and runs offline.

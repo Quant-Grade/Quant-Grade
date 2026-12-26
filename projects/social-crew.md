@@ -24,6 +24,10 @@ The market role needs a quote or a candle with a time. The network role needs co
 
 The review keeps the rejected wording separate from a corrected comparison. A second opinion can itself be invalid. Keeping the source, draft and decision distinct gives the human reviewer a way to resolve the disagreement. The documented workflow ends with review. It makes no claim that a message went out.
 
+## What happens if an editor changes the evidence?
+
+The correction step rebuilds the expected proposal from a fixed source and compares it with the packet under review. Changing the evidence or adding a claim of permission puts the draft on hold. A human can still rewrite the copy for review. The resulting transcript remains an editorial candidate, and the drafting step has no role in publishing it.
+
 ## Try the example
 
 Two invented observations reproduce the documented directions of change. Check each measure before drafting a headline. This standalone Python example uses sample inputs and runs offline.

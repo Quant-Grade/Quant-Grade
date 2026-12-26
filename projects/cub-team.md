@@ -24,6 +24,10 @@ There are two independent failure modes. A replacement file can inherit the name
 
 The round store distinguishes a claimed dispatch from an observed outcome. If a process stops after claiming the action, a second dispatch could perform the same change twice. A saved response offers a different recovery path because the record can be completed without asking the reviewer to repeat the action.
 
+## A plan can go stale before work starts
+
+The round verifier checks the task identifier and the fingerprint of the context the worker received. The worker supplies a goal, an acceptance check and an assumption worth testing. Change the underlying brief while leaving the task identifier alone and the old plan fails the check. That gives a reviewer something concrete to inspect without claiming to know what the worker understood.
+
 ## Try the example
 
 Change either the submitted text or the reference to the worker’s result. Only the intact chain passes. This standalone Python example uses sample inputs and runs offline.

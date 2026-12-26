@@ -24,6 +24,12 @@ Target Lock explores tactical encounters, party progression and village quests. 
 
 A separate escort study asks the player to bring a companion to a gate. Position, pursuit, healing and terminal outcomes matter together. A movement test that checks only the player’s final coordinates can pass even when the companion never arrived. That study was a separate candidate. The door example below isolates only action replay.
 
+## Three players arrive at Briarfall
+
+![A player between two eligible trees with identical charges, level and distance.](../art/cubforge-choice.svg)
+
+Suppose a player asks to gather wood without naming a tree. The adventure engine narrows the search to nearby resources for that skill. It prioritizes available charges, then orders candidates by level, distance and identifier. That last tie-break matters when two identical trees are within reach. The same world and the same action should pick the same tree. In the illustrated example, A sorts before B.
+
 ## Try the example
 
 A player repeats an open request after losing the reply. The second call returns the stored outcome and leaves the world revision alone. This standalone Python example uses sample inputs and runs offline.

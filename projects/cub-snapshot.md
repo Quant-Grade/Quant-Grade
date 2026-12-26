@@ -24,6 +24,10 @@ The documented scanner limits directory depth and entry count. Its default Markd
 
 A matching report and receipt establish that those output files agree. They cannot tell you whether a source changed after capture. For a consequential decision, compare the reviewed version with the current source as well. A later candidate can also pass structural checks and still fail a human review for missing meaning.
 
+## A file list is a poor measure of coverage
+
+A briefing could list ten files, read eight and quietly skip the two that matter. The finalizer records a status for each source. A document read completely in chunks can count as covered. A reference alone, a corrupt file or a denied read each gets a distinct status. The person relying on the briefing can then see exactly which part of the original question remains open.
+
 ## Try the example
 
 Count bytes before adding a note. A multibyte character can make a seemingly short line exceed the remaining space. This standalone Python example uses sample inputs and runs offline.

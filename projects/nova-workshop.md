@@ -24,6 +24,10 @@ The catalog also preserves supporting roles. One entry for external evidence imp
 
 Eleven repair specifications describe what an improved implementation should do. They are candidates. To give one credit in another project, reproduce the original failure on that target, apply the change and rerun the same case. A test record from a different installation is a useful lead.
 
+## When both runtimes use the same name
+
+One collection of 33 engineering notes covers a bridge between two runtimes. Both can expose packages under the same import name. In one Python process the result can depend on which package loaded first. The bridge runs the stages in separate processes, records what crossed the boundary and lets the originating side check the returned result. The lesson travels well to migration work where two versions of a library have to coexist.
+
 ## Try the example
 
 Compare an empty run, a partial run and a complete run with the same process exit code. This standalone Python example uses sample inputs and runs offline.

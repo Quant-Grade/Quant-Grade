@@ -24,6 +24,10 @@ An Ethereum log also belongs to a particular block. When a competing block repla
 
 A December exercise retained 273 provisional observations across two blocks. The review checked a restored copy without new network requests. This establishes a narrow recovery example. It leaves sustained collection, finality and wallet attribution separate questions. A transfer amount alone cannot identify a holder’s motive.
 
+## Closing the gap between two known blocks
+
+Suppose the collector retains blocks 100 and 104. A repair fetches 101 through 103. Each recovered block has to name its predecessor, beginning with the saved identity of 100. The final block must also match the parent recorded by 104. Three consecutive heights can still belong to the wrong branch. Checking both ends catches a plausible sequence that cannot actually reconnect the stored observations.
+
 ## Try the example
 
 Compare a height-only gap detector with one that checks the expected block. Both see two heights. Only one detects the replacement. This standalone Python example uses sample inputs and runs offline.

@@ -24,6 +24,12 @@ The storage layer partitions Parquet by venue, symbol and UTC day. Decimal field
 
 An August 2026 exercise requested ten one-minute bars. The first pass inserted ten. A fresh process repeated the same interval and downloaded zero. Even so, a completion message alone is insufficient. The post-run timestamps and remaining gap count decide whether the request is satisfied. In a multi-venue join, a minute absent everywhere needs a separate expected calendar to be noticed.
 
+## Where the repair ends
+
+![Nine UTC minute opens with three missing candles grouped into two repair windows.](../art/candleforge-repair.svg)
+
+If 09:17 and 09:18 are missing but 09:19 exists, the repair range starts at 09:17 and stops just before 09:19. The integrity check uses the same convention for the requested window and each gap. That lets two repair jobs meet at a boundary without claiming the same minute. If 09:21 is also missing, it gets its own range.
+
 ## Try the example
 
 Find an internal two-minute gap even though the last requested minute is already present. Fill it and repeat the comparison. This standalone Python example uses sample inputs and runs offline.

@@ -1,17 +1,68 @@
-[Quant-Grade](../README.md)  /  [Field guide](README.md)  /  Local AI, games & publishing
+[Quant-Grade](../README.md) · [All projects](README.md) · Local software, games and publishing
 
 # CubForge
 
-**The door should open once**
+## A shared world has to remember what happened
 
-A player opens a door and loses the reply. If the game treats a retry as a second toggle, the door closes again. That tiny interaction is a good test of a persistent world.
+CubForge uses a browser as the human player’s window into a persistent world. Software players interact through structured actions. That creates a game design problem with a systems consequence. A slow response should leave the player uncertain about the reply, never accidentally perform a second move.
 
 ![Open door → Reply lost → Still open](../art/cubforge.svg)
 
-CubForge is a local browser RPG where people and software players act through a Python interface. In the Living World edition, an identified interaction can return the saved outcome when the same actor retries the same action. Tactical encounters use a separate action format.
+## Two editions, two kinds of interaction
 
-The important detail is what counts as the same action. A different player or a changed request cannot borrow the first player’s result.
+Living World connects Briarfall and Emberdeep through region interactions. A click on stairs is interpreted as travel. The world applies the region change, updates state and gives the next view a location to draw. The chronicle gives a player a way to revisit events that are no longer visible on screen.
+
+Target Lock explores tactical encounters, party progression and village quests. It uses a different action format and stores encounter outcomes. When a reply goes missing, the client needs the identity of the original player, world and action. Changing any of those can turn an apparent retry into a different move.
+
+| Component | What to check |
+| --- | --- |
+| **Living World** | Region, adventure and world rules turn a local interaction into a persistent change. |
+| **Target Lock** | An encounter binds the world, actor and request to an outcome the client can retrieve. |
+| **Chronicle** | Keep historical events readable separately from the current view of the map. |
+
+## A companion changes the design
+
+A separate escort study asks the player to bring a companion to a gate. Position, pursuit, healing and terminal outcomes matter together. A movement test that checks only the player’s final coordinates can pass even when the companion never arrived. That study was a separate candidate. The door example below isolates only action replay.
+
+## Try the example
+
+A player repeats an open request after losing the reply. The second call returns the stored outcome and leaves the world revision alone. This standalone Python example uses sample inputs and runs offline.
+
+[Read the source](../examples/cubforge.py) · [Run all 27 examples](../examples/README.md)
+
+```sh
+python examples/cubforge.py
+```
+
+**Example output**
+
+```text
+{'door': 'open', 'revision': 1}
+```
+
+<details>
+<summary>Show the Python example</summary>
+
+```python
+receipts = {}
+world = {"door": "closed", "revision": 0}
+
+def open_door(player, request):
+    key = ("village", player, request, "open")
+    if key not in receipts:
+        world["door"] = "open"
+        world["revision"] += 1
+        receipts[key] = world.copy()
+    return receipts[key].copy()
+
+first = open_door("visitor", 7)
+assert open_door("visitor", 7) == first
+assert world["revision"] == 1
+print(world)
+```
+
+</details>
 
 ---
 
-[All projects](README.md) · Next in the guide → [NOVA Frontier](nova-frontier.md)
+**Related project** · [Cub Exchange · Cubs Meet Up](cub-exchange.md) · How two workers share one handoff

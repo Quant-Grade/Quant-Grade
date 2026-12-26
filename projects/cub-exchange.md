@@ -1,17 +1,64 @@
-[Quant-Grade](../README.md)  /  [Field guide](README.md)  /  AI agents & engineering tools
+[Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Cub Exchange
+# Cub Exchange · Cubs Meet Up
 
-**What if two agents finish at once?**
+## How two workers share one handoff
 
-Two workers reach the same output slot. One claims it. The second submission still contains useful evidence about the collision.
+Cub Exchange is the public name for the Cubs Meet Up workspace. It coordinates file-based handoffs between roles that can finish at the same time, restart separately or receive a message long after it was written. The interesting part is how the reader decides what it can trust.
 
 ![Two writers → One slot → Check receipt](../art/cub-exchange.svg)
 
-This file-based coordination workspace separates a submitted result from the receipt that makes it eligible for use. Readers can skip an interrupted write and recover an earlier complete checkpoint. Competing submissions remain available for investigation.
+## An interrupted checkpoint
 
-A file appearing in a folder proves only that something was written. Recovery depends on knowing which submission finished.
+The writer identifies the intended role and round before claiming a slot. A second writer that encounters an occupied name keeps its competing submission as evidence. A completed checkpoint includes both the payload and a record of the bytes deposited. If the first writer stops after creating the payload, the reader sees an incomplete checkpoint.
+
+The recovery reader examines rounds in descending order. A missing confirmation or a disagreement about the recorded content disqualifies a candidate. The reader reports the rejected rounds alongside the highest valid result. If none qualify, the correct answer is that recovery has no usable checkpoint.
+
+| Component | What to check |
+| --- | --- |
+| **Submission** | An exclusive slot resolves simultaneous writers. Preserve collision evidence. |
+| **Integrity** | Check the saved body against its companion record before accepting the payload. |
+| **Recovery** | Return the selected round alongside every higher round rejected and the reason. |
+
+## Delivery and acceptance
+
+A handoff can pass through a queue, arrive at the receiving side and get acknowledged before the assigned agent ever acts on it. Each observation answers a different question. The archived materials also describe more than one receipt format. Two records with similar filenames cannot be assumed interchangeable.
+
+## Try the example
+
+Walk backward through three synthetic rounds. The newest is incomplete, the second is inconsistent and the oldest is usable. This standalone Python example uses sample inputs and runs offline.
+
+[Read the source](../examples/cub-exchange.py) · [Run all 27 examples](../examples/README.md)
+
+```sh
+python examples/cub-exchange.py
+```
+
+**Example output**
+
+```text
+Resume 7 | rejected [9, 8]
+```
+
+<details>
+<summary>Show the Python example</summary>
+
+```python
+rounds = {7: ("a", "a"), 8: ("b", "changed"), 9: ("c", None)}
+rejected = []
+selected = None
+for number in sorted(rounds, reverse=True):
+    body, receipt = rounds[number]
+    if body == receipt:
+        selected = number
+        break
+    rejected.append(number)
+assert selected == 7 and rejected == [9, 8]
+print("Resume", selected, "| rejected", rejected)
+```
+
+</details>
 
 ---
 
-[All projects](README.md) · Next in the guide → [Mission Control Kernel](mission-control.md)
+**Related project** · [Cub Team](cub-team.md) · Who signs off on which version?

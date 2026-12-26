@@ -1,17 +1,58 @@
-[Quant-Grade](../README.md)  /  [Field guide](README.md)  /  Local AI, games & publishing
+[Quant-Grade](../README.md) · [All projects](README.md) · Local software, games and publishing
 
-# RaveBear Social Crew
+# Cub Social Crew
 
-**Can one snapshot tell you that a backlog is growing?**
+## Three editorial roles, three different standards of evidence
 
-A draft described a growing Bitcoin transaction backlog. A second observation showed 835 fewer pending transactions while total pending fees rose. The draft was rejected.
+Social Crew prepares short drafts from market observations, Bitcoin network data and software releases. The source determines the words a writer can defend. A price quote says nothing about a particular transfer, and a release announcement cannot prove that an upgrade is active on a network.
 
 ![First count → Second count → Revise the draft](../art/social-crew.svg)
 
-Social Crew prepares market, network and software-release drafts for editorial review. Each role works from its own type of source. Code supplies the figures, and the reviewer can compare the wording with the observations behind it.
+## When the numbers move in opposite directions
 
-A single count can describe the queue at that moment. A claim about its direction needs another observation of the same measure.
+In a recorded review, the first draft described a growing Bitcoin transaction backlog from one observation. A second capture showed 835 fewer pending transactions and 24,222 fewer virtual bytes. Aggregate pending fees had risen by 651,960 satoshis. An increase in the fee total and a decrease in the queue could both be true.
+
+The market role needs a quote or a candle with a time. The network role needs comparable observations with the same units. The release role needs to separate a published software change from an observed activation. Code supplies the figures. The writer’s job is to choose a sentence that follows from those figures.
+
+| Component | What to check |
+| --- | --- |
+| **Market desk** | A quote has a time and venue. A historical candle has an interval. |
+| **Network desk** | Compare counts, virtual bytes and fees separately at matching observations. |
+| **Release desk** | A software release candidate needs independent activation evidence before it can be described as deployed. |
+
+## What happens to a rejected draft
+
+The review keeps the rejected wording separate from a corrected comparison. A second opinion can itself be invalid. Keeping the source, draft and decision distinct gives the human reviewer a way to resolve the disagreement. The documented workflow ends with review. It makes no claim that a message went out.
+
+## Try the example
+
+Two invented observations reproduce the documented directions of change. Check each measure before drafting a headline. This standalone Python example uses sample inputs and runs offline.
+
+[Read the source](../examples/social-crew.py) · [Run all 27 examples](../examples/README.md)
+
+```sh
+python examples/social-crew.py
+```
+
+**Example output**
+
+```text
+Fewer transactions queued, higher aggregate pending fees.
+```
+
+<details>
+<summary>Show the Python example</summary>
+
+```python
+first = dict(count=5000, vbytes=820000, fees=2000000)
+last = dict(count=4165, vbytes=795778, fees=2651960)
+change = {key: last[key] - first[key] for key in first}
+assert change == dict(count=-835, vbytes=-24222, fees=651960)
+print("Fewer transactions queued, higher aggregate pending fees.")
+```
+
+</details>
 
 ---
 
-[All projects](README.md) · Next in the guide → [CandleForge](candleforge.md)
+**Related project** · [NOVA Market Intelligence Ledger](forecast-ledger.md) · Review the call as it was written

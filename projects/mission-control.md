@@ -1,17 +1,59 @@
-[Quant-Grade](../README.md)  /  [Field guide](README.md)  /  AI agents & engineering tools
+[Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
 # Mission Control Kernel
 
-**When is rejection a passing test?**
+## A correct refusal can be a passing result
 
-A test submits work that should be rejected. The controller refuses it. The test passes, and the proposed work stays outside the accepted state.
+The Mission Control Kernel tracks a task as it moves from a sealed request through dispatch, result ingestion, audit and settlement. Its test harness asks whether a scenario reached the expected decision. Its controller asks whether the proposed result should become current. Those questions often have opposite answers.
 
 ![Invalid result → Reject → Test passes](../art/mission-control.svg)
 
-The Python kernel keeps the worker result, audit and final decision separate. The persistent candidate records decisions so later reviews can trace why one version became current while another remained a proposal.
+## One scenario can have several records
 
-This is a development case study. A successful rejection test covers one decision path. It cannot establish that every recovery and scheduling case works.
+A scenario may exercise a group of outcomes. In a documented long run, the planned workload had 512 schedule slots and 569 result receipts. A writer recorded one schedule entry per receipt. Even a perfect set of individual decisions would fail a check expecting one schedule entry per scenario.
+
+An interrupted run makes the distinction concrete. All 244 recorded terminal decisions matched their expectations before a reported storage error. Three of eight required restart checkpoints were present. A score of 244 out of 244 describes only the observed decisions. It does not establish completion of the planned workload or successful recovery.
+
+| Component | What to check |
+| --- | --- |
+| **Request** | Bind a sealed task to a particular dispatch and persist the attempt. |
+| **Audit** | Keep the observed result and the independent verdict separately recoverable. |
+| **Settlement** | Compare the final decision with the scenario expectation and check the resulting state revision. |
+
+## When a provider reply goes missing
+
+A stored request can show that an attempt began without establishing its external effect. A complete request and response can support replay. A partial record needs reconciliation. Automatically repeating an uncertain action risks duplicating the effect the controller was supposed to govern.
+
+## Try the example
+
+Group three synthetic results under two scenario IDs. Count matched decisions separately from the planned scenarios. This standalone Python example uses sample inputs and runs offline.
+
+[Read the source](../examples/mission-control.py) · [Run all 27 examples](../examples/README.md)
+
+```sh
+python examples/mission-control.py
+```
+
+**Example output**
+
+```text
+2 scenarios | 3 decisions | 3 matched
+```
+
+<details>
+<summary>Show the Python example</summary>
+
+```python
+rows = [("A", "reject", "reject"), ("A", "hold", "hold"),
+        ("B", "accept", "accept")]
+scheduled = {key for key, _, _ in rows}
+matches = sum(want == got for _, want, got in rows)
+assert len(scheduled) == 2 and matches == 3
+print("2 scenarios | 3 decisions | 3 matched")
+```
+
+</details>
 
 ---
 
-[All projects](README.md) · Next in the guide → [Estate Control Center](control-center.md)
+**Related project** · [RaveBear Control Center](control-center.md) · What the operator sees when evidence is missing

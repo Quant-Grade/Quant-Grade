@@ -1,17 +1,59 @@
-[Quant-Grade](../README.md)  /  [Field guide](README.md)  /  Local AI, games & publishing
+[Quant-Grade](../README.md) · [All projects](README.md) · Local software, games and publishing
 
 # NOVA Frontier
 
-**Why does that character walk through a wall?**
+## The renderer passed. The person still walked through the wall.
 
-A scene can load perfectly and still be drawn in the wrong order. In one revision, five character painters ran after the scenery, leaving the characters in front of objects that should have hidden them.
+NOVA Frontier collects browser scenes, character studies and motion reviews. A useful review keeps the camera, subject and revision fixed long enough to isolate a single defect. If the character, scenery and draw order all change together, a better screenshot tells you very little about the repair.
 
 ![Fixed order → Sort by depth → Correct overlap](../art/nova-frontier.svg)
 
-Frontier keeps interactive scene studies and review records tied to a revision. Moving the characters into the depth-aware drawing pass let the renderer decide what belonged in front. The artists could keep the character designs intact.
+## One overlap, two rendering orders
 
-The useful comparison is the same overlap in the same view. A browser load check alone cannot tell whether the wall hides the character.
+In a documented scene, five character drawing routines ran after the scenery. A character standing behind a foreground wall could still appear on top of it. Moving the characters into the same depth-aware drawing stage gave the renderer a way to draw the near object last. The character art itself could stay unchanged.
+
+A useful regression view includes the moment before the overlap, the crossing and the first unobstructed frame afterward. A still image can show the right surface on top while hiding a one-frame reversal during motion. That is why contact sheets and continuous playback answer different questions.
+
+| Component | What to check |
+| --- | --- |
+| **Drawing order** | Place moving characters and relevant scenery in a shared depth comparison. |
+| **Motion** | Inspect approach, crossing and departure from the same camera position. |
+| **Acceptance** | Check contact, release and continuity independently. Keep each judgment tied to the reviewed revision. |
+
+## The crane test
+
+A separate lift study checked whether the payload stayed supported and whether it detached before the crane returned. A smooth return stroke still fails if the cargo follows the hook back. Support and release are observable events. The review can test them without making an aesthetic judgment about the scene.
+
+## Try the example
+
+Reverse the order of a character and a wall. The final layer at an overlapping pixel changes even though the objects do not. This standalone Python example uses sample inputs and runs offline.
+
+[Read the source](../examples/nova-frontier.py) · [Run all 27 examples](../examples/README.md)
+
+```sh
+python examples/nova-frontier.py
+```
+
+**Example output**
+
+```text
+Foreground after sorting wall
+```
+
+<details>
+<summary>Show the Python example</summary>
+
+```python
+scene = [("wall", 8), ("walker", 3)]
+fixed = scene[-1][0]
+ordered = sorted(scene, key=lambda item: item[1])
+visible = ordered[-1][0]
+assert fixed == "walker" and visible == "wall"
+print("Foreground after sorting", visible)
+```
+
+</details>
 
 ---
 
-[All projects](README.md) · Next in the guide → [RaveBear Social Crew](social-crew.md)
+**Related project** · [Quant-Grade Ecosystem](quant-grade.md) · How a finding earns a place in the field guide

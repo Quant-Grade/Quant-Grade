@@ -1,17 +1,60 @@
-[Quant-Grade](../README.md)  /  [Field guide](README.md)  /  Market data & on-chain research
+[Quant-Grade](../README.md) · [All projects](README.md) · Market data and on-chain research
 
 # CandleForge
 
-**How many minutes did we actually save?**
+## Download the holes, then prove they closed
 
-A ten-minute download returns eight candles. The request succeeded. The chart still has two holes.
+CandleForge is a Python collection and research tool with a command line, local API and optional browser console. It keeps exchange observations separate. A researcher can compare prices across venues without turning the highest print on one exchange and the lowest print on another into a tradeable candle.
 
 ![10 expected → 8 stored → 2 to recover](../art/candleforge.svg)
 
-CandleForge keeps one-minute candles by exchange in Parquet. Before repeating a request, it compares the timestamps already on disk with the interval the researcher asked for. The missing spans become the next requests. A local API and command line expose the remaining gaps.
+## Backfill and sync solve different problems
 
-I want to see the two missing minutes before comparing venues. Filling a gap with the last price would invent a quiet market.
+A bounded backfill compares the requested UTC interval with the timestamps stored on disk. Adjacent missing minutes become requests. A routine sync normally starts after the most recent stored candle. If the missing minutes are in the middle of yesterday’s session, advancing the latest timestamp cannot repair them.
+
+The storage layer partitions Parquet by venue, symbol and UTC day. Decimal fields preserve price precision. An identical repeat can be counted without writing another candle. A conflicting value leaves the original observation intact and creates an issue for review. SQLite tracks coverage, jobs and provider health separately.
+
+| Component | What to check |
+| --- | --- |
+| **Collection** | Backfill missing spans and stop pagination if a provider repeats its cursor. |
+| **Comparison** | Composite candles use median opens and closes, extreme highs and lows, and summed volume. |
+| **Wick review** | One historical rule requires 30 complete later minutes without a touch. The result becomes knowable only after that window. |
+
+## The second run is the interesting one
+
+An August 2026 exercise requested ten one-minute bars. The first pass inserted ten. A fresh process repeated the same interval and downloaded zero. Even so, a completion message alone is insufficient. The post-run timestamps and remaining gap count decide whether the request is satisfied. In a multi-venue join, a minute absent everywhere needs a separate expected calendar to be noticed.
+
+## Try the example
+
+Find an internal two-minute gap even though the last requested minute is already present. Fill it and repeat the comparison. This standalone Python example uses sample inputs and runs offline.
+
+[Read the source](../examples/candleforge.py) · [Run all 27 examples](../examples/README.md)
+
+```sh
+python examples/candleforge.py
+```
+
+**Example output**
+
+```text
+Initial holes [3, 4] | requested on repeat 0
+```
+
+<details>
+<summary>Show the Python example</summary>
+
+```python
+expected = set(range(10))
+stored = {0, 1, 2, 5, 6, 7, 8, 9}
+missing = sorted(expected - stored)
+assert missing == [3, 4] and max(stored) == 9
+stored.update(missing)
+assert not expected - stored
+print("Initial holes", missing, "| requested on repeat", len(expected - stored))
+```
+
+</details>
 
 ---
 
-[All projects](README.md) · Next in the guide → [CryptoSystems](cryptosystems.md)
+**Related project** · [API Registry & Level 2 Order Book](order-book.md) · Two different jobs behind a market feed

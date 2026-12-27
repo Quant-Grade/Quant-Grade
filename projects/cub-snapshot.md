@@ -2,6 +2,10 @@
 
 # Cub Snapshot
 
+**[Open Cub Snapshot](https://github.com/Quant-Grade/QG-Cub-Snapshot-)** · [Short example](#try-the-example)
+
+**In the repository** · The packer counts a trailing newline after each note. The bear emoji costs four UTF-8 bytes plus that newline. The small example below measures the text alone.
+
 ## A useful briefing should know when to leave something out
 
 Cub Snapshot turns selected project folders into a compact Markdown briefing. A reader gets the entry points, reviewed descriptions and a record of what the scan covered. The scarce resource is attention. An old explanation that sounds certain can cost more than an honest blank.

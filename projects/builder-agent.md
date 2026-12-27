@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Builder Agent
+# Agent Builder
+
+**[Open Agent Builder](https://github.com/Quant-Grade/QG-Agent-Builder)** · [Short example](#try-the-example)
+
+**In the repository** · Compare **Complete report** with **Truncated**. The same passing line survives both captures. Below, three recorded turns show how a reviewer can check a claim without executing a script.
 
 ## The test ended. Did it pass?
 

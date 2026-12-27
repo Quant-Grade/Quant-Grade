@@ -2,6 +2,10 @@
 
 # Quant-Grade Ecosystem
 
+**Reading experiment** · Pick a number in a project note and follow it back to the experiment. Check the unit and population before comparing it with the output of the teaching example.
+
+Related work in [Algorithm Lab](https://github.com/Quant-Grade/QG-Algorithm-Lab-)
+
 ## How a finding earns a place in the field guide
 
 Three kinds of work share the Quant-Grade name. Market research asks what was observable at a decision point. NOVA Frontier asks which version of a scene a reviewer actually saw. Editorial work decides how much of that evidence a reader needs to understand a claim. Each has its own review process.

@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Market data and on-chain research
 
-# CryptoSystems
+# Data Collector
+
+**[Open Data Collector](https://github.com/Quant-Grade/QG-Data-Collector)** · [Short example](#try-the-example)
+
+**In the repository** · At seconds 60, 63, 66 and 68, North reports **8 → 12 → 11 → 11** units. The guide below uses a separate three-cutoff sample, **5 → 6 → 6**, with a late arrival and an identical repeat.
 
 ## A correction has two clocks
 
@@ -26,7 +30,7 @@ Collection owns the observations. Market Intel defines price increments, time wi
 
 ## Try the example
 
-Reconstruct volume at two cutoffs. The last observation is a duplicate delivery of the previous trade. This standalone Python example uses sample inputs and runs offline.
+Reconstruct volume at three cutoffs. The last observation is a duplicate delivery of the previous trade. This standalone Python example uses sample inputs and runs offline.
 
 [Read the source](../examples/cryptosystems.py) · [Run all 27 examples](../examples/README.md)
 

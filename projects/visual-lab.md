@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Quantitative experiments
 
-# Quant-Grade Visual Lab
+# Visual Lab
+
+**[Open Visual Lab](https://github.com/Quant-Grade/QG-Visual-Lab-)** · [Short example](#try-the-example)
+
+**In the repository** · Compare a quiet desk with a flat desk. Only the second has a numeric mean. The scored counts in the historical display below describe sample size, independent of performance.
 
 ## How a scoreboard can mislead
 

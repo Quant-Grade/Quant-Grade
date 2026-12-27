@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Quantitative experiments
 
-# Quant-Grade Algo Training
+# Algorithm Lab
+
+**[Open Algorithm Lab](https://github.com/Quant-Grade/QG-Algorithm-Lab-)** · [Short example](#try-the-example)
+
+**In the repository** · In **One strong block**, remove C and inspect the mean advantage. The small example below subtracts two fixed historical scores. It contains no individual blocks.
 
 ## Keep the experiments that said no
 

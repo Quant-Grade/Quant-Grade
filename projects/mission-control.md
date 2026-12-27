@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Mission Control Kernel
+# Mission Kernel
+
+**[Open Mission Kernel](https://github.com/Quant-Grade/QG-Mission-Kernel-)** · [Short example](#try-the-example)
+
+**In the repository** · Compare **Retry** with **Changed receipt**. Repeating a decision is different from assigning a second meaning to its identifier.
 
 ## A correct refusal can be a passing result
 

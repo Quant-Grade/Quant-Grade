@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Local software, games and publishing
 
-# Customer-Owned AI · Business Workflows
+# Private Intelligence
+
+**[Open Private Intelligence](https://github.com/Quant-Grade/QG-Private-Intelligence-)** · [Short example](#try-the-example)
+
+**In the repository** · Submit the same issuer and invoice number twice with different line items that add to the same total. The second arrival looks like a duplicate to this exercise. The short example below isolates the unique reservation.
 
 ## What a pilot has to earn
 

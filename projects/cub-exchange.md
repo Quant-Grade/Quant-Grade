@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Cub Exchange · Cubs Meet Up
+# Cub Nexus
+
+**[Open Cub Nexus](https://github.com/Quant-Grade/QG-Cub-Nexus-)** · [Short example](#try-the-example)
+
+**In the repository** · Start with round 12. The interrupted case falls back to 11. The collision case rejects both newer rounds and resumes 10.
 
 ## How two workers share one handoff
 

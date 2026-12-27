@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# RaveBear Control Center
+# Control Center
+
+**[Open Control Center](https://github.com/Quant-Grade/QG-Control-Center)** · [Short example](#try-the-example)
+
+**In the repository** · Switch between **Worker gone**, **Sealed result** and **Timeout**. The guide example below focuses on a different distinction, whether the source was a rehearsal.
 
 ## What the operator sees when evidence is missing
 

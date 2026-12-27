@@ -2,6 +2,10 @@
 
 # Cub Team
 
+**[Open Cub Team](https://github.com/Quant-Grade/QG-Cub-Team-)** · [Short example](#try-the-example)
+
+**In the repository** · Leave the review untouched and change the submitted patch afterward. Check which version the lead can accept.
+
 ## Who signs off on which version?
 
 Cub Team separates leadership, coordination, implementation and independent review. A worker can make the requested change. A reviewer can judge it sound. A leader still needs to know that the item awaiting acceptance is the same item that went through that chain.

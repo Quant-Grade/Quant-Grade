@@ -2,6 +2,10 @@
 
 # Mathematical Auction Atlas
 
+**Reading experiment** · Draw two routes between the same open and close. Visit the high first on one route and the low first on the other. The candle survives the change. The order of events does not.
+
+Related work in [Paper 100](https://github.com/Quant-Grade/QG-Paper-100)
+
 ## An interval tells you less than a path
 
 The Mathematical Auction Atlas examines what can be deduced from incomplete observations. The simplest example is a candle whose high and low both cross boundaries you care about. The chart tells you the range. An order-sensitive study needs to know which boundary was reached first.

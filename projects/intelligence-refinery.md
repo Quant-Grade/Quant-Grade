@@ -2,6 +2,10 @@
 
 # Intelligence Refinery
 
+**Reading experiment** · Give two different failures the same error message. A useful search finds both. A useful repair still needs a test that distinguishes their causes.
+
+Related work in [NOVA Workshop](https://github.com/Quant-Grade/QG-NOVA-Workshop-)
+
 ## Finding a fix is only the first half of reuse
 
 The Intelligence Refinery organizes older code, review notes and engineering decisions so a researcher can find the original evidence again. A query might begin with a vague memory of a recovery rule. The useful answer is the source, its revision and the limits of the earlier test.

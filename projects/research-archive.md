@@ -2,6 +2,10 @@
 
 # Sequence Research Archive
 
+**Reading experiment** · Cover the future observations, write down which event must come first and then uncover the record one interval at a time. Keep unresolved cases in the count.
+
+Related work in [NOVA Market Ledger](https://github.com/Quant-Grade/G-NOVA-Market-Ledger-)
+
 ## Reconstruct the decision before computing the outcome
 
 The Sequence Research Archive organizes studies around the event that started the measurement. A reviewer needs the original reference, when the event became eligible, which later observations counted and how the study treated an interruption. A result table alone rarely preserves all four.

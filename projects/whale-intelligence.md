@@ -2,6 +2,10 @@
 
 # Whale Intelligence
 
+**[Open Whale Intelligence](https://github.com/Quant-Grade/QG-Whale-Intelligence)** · [Short example](#try-the-example)
+
+**In the repository** · Keep the three heights in place and replace the middle block. Check the identity and parent links. The guide example below compares block identities at two heights only.
+
 ## One transaction, several accounts of it
 
 Whale Intelligence brings vendor reports and Ethereum chain observations into a review workflow. A transfer can appear in fragments, get corrected or lose its place on the canonical chain. A reader needs the current view and enough history to understand how it changed.

@@ -2,6 +2,10 @@
 
 # API Registry & Level 2 Order Book
 
+**Reading experiment** · Start with a healthy heartbeat and a missing book update. Which parts of the price display can still be trusted?
+
+Related work in [BTC Minute Collector](https://github.com/Quant-Grade/btc_1m_ohclv_WS)
+
 ## Two different jobs behind a market feed
 
 The registry describes what a provider says a channel supplies. The offline book tests whether a particular reconstruction behaves as expected. Keeping those jobs separate lets a researcher compare contracts before a network adapter or account is involved.

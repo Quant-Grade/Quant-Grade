@@ -2,6 +2,10 @@
 
 # NOVA Workshop
 
+**[Open NOVA Workshop](https://github.com/Quant-Grade/QG-NOVA-Workshop-)** · [Short example](#try-the-example)
+
+**In the repository** · Select **Broken control**. The suite reports both required cases but lets a deliberately broken sample through. The short example below checks coverage alone.
+
 ## A reusable answer to a recurring bug
 
 NOVA Workshop is an engineering reference assembled from mechanisms found across earlier projects. It connects a failure someone can recognize with the code pattern, the conditions under which it was useful and a test that would expose an incomplete repair.

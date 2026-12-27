@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# RaveBear Agent Foundation
+# Agent Foundation
+
+**[Open Agent Foundation](https://github.com/Quant-Grade/QG-Agent-Foundation)** · [Short example](#try-the-example)
+
+**In the repository** · Compare **Edited checklist** with **New revision**. The same title can survive either change. The smaller example below checks three citations against one title.
 
 ## The smallest useful restart
 

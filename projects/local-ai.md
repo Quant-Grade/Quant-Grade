@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Local software, games and publishing
 
-# Customer-Owned AI · Business Workflows
+# Private Intelligence
+
+**[Open Private Intelligence](https://github.com/Quant-Grade/QG-Private-Intelligence-)** · Pilot design and synthetic workflow study · no client data
+
+Try two documents with the same identifier and total but different line items. A check limited to identity and amount cannot distinguish them. A pilot needs an agreed rule for revisions before real documents enter it.
 
 ## What a pilot has to earn
 

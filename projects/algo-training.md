@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Quantitative experiments
 
-# Quant-Grade Algo Training
+# Algorithm Lab
+
+**[Open Algorithm Lab](https://github.com/Quant-Grade/QG-Algorithm-Lab-)** · Archived comparisons · executable sensitivity study
+
+Leave out the strongest block of the synthetic sample. Check whether the improvement survives. This sensitivity exercise uses different observations and a different test from the archived study.
 
 ## Keep the experiments that said no
 

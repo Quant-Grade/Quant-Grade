@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Memory Ready
+# Memory Core
+
+**[Open Memory Core](https://github.com/Quant-Grade/QG-Memory-Core)** · Local retrieval and recovery design · revision model
+
+Hold the checkpoint still and advance the document. Rebuild a stale index only after checking whether another writer has already published a different revision.
 
 ## How a correction survives a restart
 

@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# RaveBear Control Center
+# Control Center
+
+**[Open Control Center](https://github.com/Quant-Grade/QG-Control-Center)** · Terminal implementation · fictional observations
+
+Compare a sealed result with a dead worker and a timed-out scan. The last case needs another observation before the operator can draw a conclusion.
 
 ## What the operator sees when evidence is missing
 

@@ -2,6 +2,12 @@
 
 # Paper 100
 
+**[Open Paper 100](https://github.com/Quant-Grade/QG-Paper-100)** · Historical replay and separate forward trial · synthetic clock
+
+At minute 27 the outcome exists. Move the clock to 29 without changing prices. The extra two minutes change eligibility for every account, including the ten that skipped entry.
+
+The numbers below describe different runs. The browser clock uses synthetic accounts, the historical replay audits accounting and the forward trial checks what arrived after it began.
+
 ## An account for each experiment
 
 Paper 100 runs ten numerical learning policies on each of ten instruments. Each policy maintains its own learned state, paper cash and pending decisions. A skipped trade and a missing observation mean different things. A policy can learn from an eligible outcome even when it took no position.

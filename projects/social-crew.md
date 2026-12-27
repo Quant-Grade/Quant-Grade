@@ -2,6 +2,10 @@
 
 # Cub Social Crew
 
+**Reading experiment** · Change just one input to a headline and check which sentence must be withdrawn. The editorial decision is easiest to inspect when every number has a source.
+
+Related work in [Market Desk](https://github.com/Quant-Grade/Quant-Grade-Market-Desk)
+
 ## Three editorial roles, three different standards of evidence
 
 Social Crew prepares short drafts from market observations, Bitcoin network data and software releases. The source determines the words a writer can defend. A price quote says nothing about a particular transfer, and a release announcement cannot prove that an upgrade is active on a network.

@@ -2,6 +2,12 @@
 
 # CubForge
 
+**[Open CubForge](https://github.com/Quant-Grade/QG-CubForge-)** · Two game editions · single-player puzzle and action replay
+
+Lose the reply on a move in Lantern Run. Retry it and watch the counter. Then switch to the two-player replay and compare a retry by the original actor with a competing pickup.
+
+The offline puzzle resets on refresh. The shared-world design below explains why the original server needs a more durable answer.
+
 ## A shared world has to remember what happened
 
 CubForge uses a browser as the human player’s window into a persistent world. Software players interact through structured actions. That creates a game design problem with a systems consequence. A slow response should leave the player uncertain about the reply, never accidentally perform a second move.
@@ -22,13 +28,13 @@ Target Lock explores tactical encounters, party progression and village quests. 
 
 ## A companion changes the design
 
-A separate escort study asks the player to bring a companion to a gate. Position, pursuit, healing and terminal outcomes matter together. A movement test that checks only the player’s final coordinates can pass even when the companion never arrived. That study was a separate candidate. The door example below isolates only action replay.
+A separate escort study asks the player to bring a companion to a gate. Position, pursuit, healing and terminal outcomes matter together. A movement test that checks only the player’s final coordinates can pass even when the companion never arrived. That study was a separate candidate. The public replay isolates the action and its receipt.
 
 ## Three players arrive at Briarfall
 
 ![A player between two eligible trees with identical charges, level and distance.](../art/cubforge-choice.svg)
 
-Suppose a player asks to gather wood without naming a tree. The adventure engine narrows the search to nearby resources for that skill. It prioritizes available charges, then orders candidates by level, distance and identifier. That last tie-break matters when two identical trees are within reach. The same world and the same action should pick the same tree. In the illustrated example, A sorts before B.
+Suppose a player asks to gather wood without naming a tree. The adventure engine narrows the search to nearby resources for that skill. It prioritizes available charges, then orders candidates by level, distance and identifier. That last tie-break matters when two identical trees are within reach. The same world and the same action should pick the same tree. For two otherwise equal candidates named A and B, the ordering selects A.
 
 ## Try the example
 

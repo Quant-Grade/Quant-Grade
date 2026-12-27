@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Builder Agent
+# Agent Builder
+
+**[Open Agent Builder](https://github.com/Quant-Grade/QG-Agent-Builder)** · Implemented extension · recorded results only
+
+In the truncated case, the requested line survives. Compare its result with the earlier complete report and with evidence from a different build.
 
 ## The test ended. Did it pass?
 

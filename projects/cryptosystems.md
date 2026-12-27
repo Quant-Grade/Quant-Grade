@@ -1,6 +1,12 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Market data and on-chain research
 
-# CryptoSystems
+# Data Collector
+
+**[Open Data Collector](https://github.com/Quant-Grade/QG-Data-Collector)** · Collection and replay components · synthetic clock
+
+Reverse the order of the input list. Revision identity and arrival time should recover the same eligible trades at a fixed cutoff.
+
+The teaching example and the architecture use different quantities. Compare the times at which a correction becomes visible.
 
 ## A correction has two clocks
 

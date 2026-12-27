@@ -2,6 +2,10 @@
 
 # CandleForge
 
+**[Open CandleForge](https://github.com/Quant-Grade/QG-CandleForge-)** · Collection system · runnable CSV auditor
+
+Treat a venue with no trades separately from a failed download. An expected calendar finds missing observations. Only the venue contract and independent evidence can explain their absence.
+
 ## Download the holes, then prove they closed
 
 CandleForge is a Python collection and research tool with a command line, local API and optional browser console. It keeps exchange observations separate. A researcher can compare prices across venues without turning the highest print on one exchange and the lowest print on another into a tradeable candle.
@@ -17,8 +21,8 @@ The storage layer partitions Parquet by venue, symbol and UTC day. Decimal field
 | Component | What to check |
 | --- | --- |
 | **Collection** | Backfill missing spans and stop pagination if a provider repeats its cursor. |
-| **Comparison** | Composite candles use median opens and closes, extreme highs and lows, and summed volume. |
-| **Wick review** | One historical rule requires 30 complete later minutes without a touch. The result becomes knowable only after that window. |
+| **Comparison** | A composite summarizes multiple venues. Its extremes may come from different markets. |
+| **Wick review** | A test that needs later observations must wait for the entire review window before recording a result. |
 
 ## The second run is the interesting one
 

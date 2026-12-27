@@ -2,6 +2,10 @@
 
 # NOVA Frontier
 
+**Reading experiment** · Pause the scene at an overlap. Keep the character in the same position and reverse the drawing order. A screenshot can expose a depth error that a movement test misses.
+
+Related work in [CubForge](https://github.com/Quant-Grade/QG-CubForge-)
+
 ## The renderer passed. The person still walked through the wall.
 
 NOVA Frontier collects browser scenes, character studies and motion reviews. A useful review keeps the camera, subject and revision fixed long enough to isolate a single defect. If the character, scenery and draw order all change together, a better screenshot tells you very little about the repair.

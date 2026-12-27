@@ -2,6 +2,10 @@
 
 # Whale Intelligence
 
+**[Open Whale Intelligence](https://github.com/Quant-Grade/QG-Whale-Intelligence)** · Historical collection and recovery records · synthetic chain
+
+Keep the three heights occupied and swap one identity. A height-only completeness check still passes. The parent and identity checks reveal the break.
+
 ## One transaction, several accounts of it
 
 Whale Intelligence brings vendor reports and Ethereum chain observations into a review workflow. A transfer can appear in fragments, get corrected or lose its place on the canonical chain. A reader needs the current view and enough history to understand how it changed.

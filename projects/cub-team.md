@@ -2,6 +2,10 @@
 
 # Cub Team
 
+**[Open Cub Team](https://github.com/Quant-Grade/QG-Cub-Team-)** · Coordination software · review simulation
+
+Keep the approval intact and change the patch. Requiring another review protects the original reviewer from silently approving a later edit.
+
 ## Who signs off on which version?
 
 Cub Team separates leadership, coordination, implementation and independent review. A worker can make the requested change. A reviewer can judge it sound. A leader still needs to know that the item awaiting acceptance is the same item that went through that chain.

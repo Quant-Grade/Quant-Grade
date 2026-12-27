@@ -2,6 +2,10 @@
 
 # Agent Foundation Archive
 
+**Reading experiment** · A package comparison can show exactly what changed. Restoring the same task also needs an accepted checkpoint. Look for the point where those two checks part ways.
+
+Related work in [Agent Foundation](https://github.com/Quant-Grade/QG-Agent-Foundation)
+
 ## Which version of an agent can you actually recover?
 
 A distribution can look complete while combining reusable software, deployment records and a particular agent’s working state. This archive is useful because it contains a smaller, separately inventoried package inside the historical bundle. That gives the recovery exercise a precise scope.

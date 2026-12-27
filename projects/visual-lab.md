@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Quantitative experiments
 
-# Quant-Grade Visual Lab
+# Visual Lab
+
+**[Open Visual Lab](https://github.com/Quant-Grade/QG-Visual-Lab-)** · Read-only reporting design · offline scoring exercise
+
+Compare a quiet desk with a flat desk. Only one can report an average of zero. Now ask whether both displays tell you how many attempts qualified.
 
 ## How a scoreboard can mislead
 

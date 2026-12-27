@@ -2,6 +2,10 @@
 
 # NOVA Workshop
 
+**[Open NOVA Workshop](https://github.com/Quant-Grade/QG-NOVA-Workshop-)** · Reference collection · transfer checks
+
+Run an empty suite and a suite that lets a deliberately broken sample pass. Both can exit cleanly. Neither demonstrates that the fix works.
+
 ## A reusable answer to a recurring bug
 
 NOVA Workshop is an engineering reference assembled from mechanisms found across earlier projects. It connects a failure someone can recognize with the code pattern, the conditions under which it was useful and a test that would expose an incomplete repair.

@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Quantitative experiments
 
-# RaveBear Market Agents
+# Market Agents
+
+**[Open Market Agents](https://github.com/Quant-Grade/QG-Market-Agents-)** · Research bridge and recorded paper trial · synthetic cost model
+
+Hold the price path fixed and raise only the costs. Check which term changes sign. Then remove a required observation and look for a score that should never have been assigned.
 
 ## A proposal is only the beginning
 

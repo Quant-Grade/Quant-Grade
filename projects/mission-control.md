@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Mission Control Kernel
+# Mission Kernel
+
+**[Open Mission Kernel](https://github.com/Quant-Grade/QG-Mission-Kernel-)** · Historical endurance evidence · isolated test scope
+
+Introduce a duplicate receipt. An exact replay and a different decision under the same identifier should produce different outcomes.
 
 ## A correct refusal can be a passing result
 

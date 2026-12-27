@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · Quantitative experiments
 
-# NOVA Market Intelligence Ledger
+# NOVA Market Ledger
+
+**[Open NOVA Market Ledger](https://github.com/Quant-Grade/G-NOVA-Market-Ledger-)** · Research ledger · synthetic event sequences
+
+Move the target earlier without changing the event vocabulary. Compare a partial path at the deadline with one that still has time left.
 
 ## Review the call as it was written
 

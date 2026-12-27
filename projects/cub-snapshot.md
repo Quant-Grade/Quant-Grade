@@ -2,6 +2,10 @@
 
 # Cub Snapshot
 
+**[Open Cub Snapshot](https://github.com/Quant-Grade/QG-Cub-Snapshot-)** · Briefing tools · byte-budget exercise
+
+Remove one byte from the allowance. Then restore the space and mark the source stale. Two shorter briefings can have very different causes.
+
 ## A useful briefing should know when to leave something out
 
 Cub Snapshot turns selected project folders into a compact Markdown briefing. A reader gets the entry points, reviewed descriptions and a record of what the scan covered. The scarce resource is attention. An old explanation that sounds certain can cost more than an honest blank.

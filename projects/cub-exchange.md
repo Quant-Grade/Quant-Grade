@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# Cub Exchange · Cubs Meet Up
+# Cub Nexus
+
+**[Open Cub Nexus](https://github.com/Quant-Grade/QG-Cub-Nexus-)** · File handoff implementation · in-memory model
+
+Interrupt the newest write, then introduce two competing submissions. Follow the rejected rounds as well as the first usable one.
 
 ## How two workers share one handoff
 

@@ -1,6 +1,10 @@
 [Quant-Grade](../README.md) · [All projects](README.md) · AI agents and memory
 
-# RaveBear Agent Foundation
+# Agent Foundation
+
+**[Open Agent Foundation](https://github.com/Quant-Grade/QG-Agent-Foundation)** · Implemented foundation · restart exercise
+
+Change the words under the same document title. Then restore them and retry a committed turn. The first path should block reuse. The second should find the receipt.
 
 ## The smallest useful restart
 

@@ -2,9 +2,9 @@
 
 # Agent Builder
 
-**[Open Agent Builder](https://github.com/Quant-Grade/QG-Agent-Builder)** · Implemented extension · recorded results only
+**[Open Agent Builder](https://github.com/Quant-Grade/QG-Agent-Builder)** · [Short example](#try-the-example)
 
-In the truncated case, the requested line survives. Compare its result with the earlier complete report and with evidence from a different build.
+**In the repository** · Compare **Complete report** with **Truncated**. The same passing line survives both captures. Below, three recorded turns show how a reviewer can check a claim without executing a script.
 
 ## The test ended. Did it pass?
 

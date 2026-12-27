@@ -2,9 +2,9 @@
 
 # Memory Core
 
-**[Open Memory Core](https://github.com/Quant-Grade/QG-Memory-Core)** · Local retrieval and recovery design · revision model
+**[Open Memory Core](https://github.com/Quant-Grade/QG-Memory-Core)** · [Short example](#try-the-example)
 
-Hold the checkpoint still and advance the document. Rebuild a stale index only after checking whether another writer has already published a different revision.
+**In the repository** · Watch the document and search index advance independently of the mission checkpoint. The example below narrows recovery to the document and its pending write.
 
 ## How a correction survives a restart
 

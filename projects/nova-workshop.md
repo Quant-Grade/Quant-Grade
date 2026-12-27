@@ -2,9 +2,9 @@
 
 # NOVA Workshop
 
-**[Open NOVA Workshop](https://github.com/Quant-Grade/QG-NOVA-Workshop-)** · Reference collection · transfer checks
+**[Open NOVA Workshop](https://github.com/Quant-Grade/QG-NOVA-Workshop-)** · [Short example](#try-the-example)
 
-Run an empty suite and a suite that lets a deliberately broken sample pass. Both can exit cleanly. Neither demonstrates that the fix works.
+**In the repository** · Select **Broken control**. The suite reports both required cases but lets a deliberately broken sample through. The short example below checks coverage alone.
 
 ## A reusable answer to a recurring bug
 

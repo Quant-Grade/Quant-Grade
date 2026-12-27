@@ -2,11 +2,9 @@
 
 # CubForge
 
-**[Open CubForge](https://github.com/Quant-Grade/QG-CubForge-)** · Two game editions · single-player puzzle and action replay
+**[Open CubForge](https://github.com/Quant-Grade/QG-CubForge-)** · [Short example](#try-the-example)
 
-Lose the reply on a move in Lantern Run. Retry it and watch the counter. Then switch to the two-player replay and compare a retry by the original actor with a competing pickup.
-
-The offline puzzle resets on refresh. The shared-world design below explains why the original server needs a more durable answer.
+**In the repository** · Lantern Run replays a saved message within one browser session. The separate Python exercise skips repeated actions and detects conflicting requests. The compact example below saves a door result with its revision.
 
 ## A shared world has to remember what happened
 

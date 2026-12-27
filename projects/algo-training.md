@@ -2,9 +2,9 @@
 
 # Algorithm Lab
 
-**[Open Algorithm Lab](https://github.com/Quant-Grade/QG-Algorithm-Lab-)** · Archived comparisons · executable sensitivity study
+**[Open Algorithm Lab](https://github.com/Quant-Grade/QG-Algorithm-Lab-)** · [Short example](#try-the-example)
 
-Leave out the strongest block of the synthetic sample. Check whether the improvement survives. This sensitivity exercise uses different observations and a different test from the archived study.
+**In the repository** · In **One strong block**, remove C and inspect the mean advantage. The small example below subtracts two fixed historical scores. It contains no individual blocks.
 
 ## Keep the experiments that said no
 

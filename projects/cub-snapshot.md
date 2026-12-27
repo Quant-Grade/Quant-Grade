@@ -2,9 +2,9 @@
 
 # Cub Snapshot
 
-**[Open Cub Snapshot](https://github.com/Quant-Grade/QG-Cub-Snapshot-)** · Briefing tools · byte-budget exercise
+**[Open Cub Snapshot](https://github.com/Quant-Grade/QG-Cub-Snapshot-)** · [Short example](#try-the-example)
 
-Remove one byte from the allowance. Then restore the space and mark the source stale. Two shorter briefings can have very different causes.
+**In the repository** · The packer counts a trailing newline after each note. The bear emoji costs four UTF-8 bytes plus that newline. The small example below measures the text alone.
 
 ## A useful briefing should know when to leave something out
 

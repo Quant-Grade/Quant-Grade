@@ -2,9 +2,9 @@
 
 # Cub Nexus
 
-**[Open Cub Nexus](https://github.com/Quant-Grade/QG-Cub-Nexus-)** · File handoff implementation · in-memory model
+**[Open Cub Nexus](https://github.com/Quant-Grade/QG-Cub-Nexus-)** · [Short example](#try-the-example)
 
-Interrupt the newest write, then introduce two competing submissions. Follow the rejected rounds as well as the first usable one.
+**In the repository** · Start with round 12. The interrupted case falls back to 11. The collision case rejects both newer rounds and resumes 10.
 
 ## How two workers share one handoff
 

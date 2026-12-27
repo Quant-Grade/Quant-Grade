@@ -2,22 +2,22 @@
 
 # RaveBear · Quant-Grade
 
-I’m Matthew, the architect behind Quant-Grade. I work on a factory floor and run an independent engineering lab around it. I build **market data systems, quantitative experiments and AI agents**. I also build games, which have a funny way of finding the same bugs.
+I’m Matthew, aka RaveBear. I work on a factory floor. After my shift I build Quant-Grade, an independent lab for **market data, simulations and AI agents**. I build games here too. A player who clicks twice can teach you a lot about recovery.
 
 My favorite question is **“What happens when it breaks halfway through?”**
 
-**[Explore 27 illustrated studies](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)** · [Run the offline examples](https://github.com/Quant-Grade/Quant-Grade/blob/main/examples/README.md) · [Read the code below](#public-code)
+**[Explore 27 illustrated studies](projects/README.md)** · [Run the Python examples](examples/README.md) · [Inspect the code](#public-code) · [Explore a local AI workflow](https://github.com/Quant-Grade/QG-Private-Intelligence-)
 
 ## Three ways into the lab
 
 **[CandleForge](https://github.com/Quant-Grade/QG-CandleForge-) · Data infrastructure**  
-Two exchanges miss the same minute. A comparison between them finds nothing wrong. Build the calendar first, repair seven holes and see why one candle still has two closing prices.
+Two exchanges miss 09:05. Comparing the feeds hides the shared gap. Use a calendar to recover seven missing records, then find the closing price that still has two answers.
 
 **[Paper 100](https://github.com/Quant-Grade/QG-Paper-100) · Quantitative research**  
-In the offline demo a hundred accounts share a clock. Ninety trade. All one hundred can learn. Move the clock from minute 27 to 29 and see which part of the evidence was missing.
+Compare minutes 27 and 29. Both show 90 simulated fills. When the outcome arrives, all 100 accounts qualify for an update, including the ten that skipped entry. The demo counts eligibility without training a model.
 
 **[CubForge](https://github.com/Quant-Grade/QG-CubForge-) · Multiplayer worlds**  
-A player takes a lantern. The world remembers. The reply goes missing. Play *Lantern Run* offline, then trace the retry that keeps a second lantern out of the inventory.
+Lose a reply in *Lantern Run*. Retry the move and watch the counter stay put. Then give two players one lantern in a separate replay and see which requests change the world.
 
 ## Where the work connects
 
@@ -28,7 +28,7 @@ A player takes a lantern. The world remembers. The reply goes missing. Play *Lan
 <details>
 <summary><strong>Follow a problem across the lab</strong></summary>
 
-- **Reconstruct a market event.** [Data Collector](https://github.com/Quant-Grade/QG-Data-Collector) separates the time of a trade from its arrival. [Whale Intelligence](https://github.com/Quant-Grade/QG-Whale-Intelligence) follows a blockchain transfer when the block itself changes. [Auction Atlas](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/auction-atlas.md) shows how two paths can produce the same candle.
+- **Reconstruct a market event.** [Data Collector](https://github.com/Quant-Grade/QG-Data-Collector) separates the time of a trade from its arrival. [Whale Intelligence](https://github.com/Quant-Grade/QG-Whale-Intelligence) follows a blockchain transfer when the block itself changes. [Auction Atlas](projects/auction-atlas.md) shows how two paths can produce the same candle.
 - **Challenge a research result.** [NOVA Market Ledger](https://github.com/Quant-Grade/G-NOVA-Market-Ledger-) checks which claim was on record. [Algorithm Lab](https://github.com/Quant-Grade/QG-Algorithm-Lab-) keeps the experiment where better forecasts still led to worse decisions.
 - **Resume an agent’s work.** [Memory Core](https://github.com/Quant-Grade/QG-Memory-Core) preserves revisions. [Cub Snapshot](https://github.com/Quant-Grade/QG-Cub-Snapshot-) limits what enters the next briefing. [Cub Nexus](https://github.com/Quant-Grade/QG-Cub-Nexus-) recovers a handoff. [Cub Team](https://github.com/Quant-Grade/QG-Cub-Team-) asks whether the reviewer saw the current revision of a patch.
 - **Decide when to trust a result.** [Mission Kernel](https://github.com/Quant-Grade/QG-Mission-Kernel-) separates completion from acceptance. [Control Center](https://github.com/Quant-Grade/QG-Control-Center) shows what an operator can still establish after a worker disappears. [NOVA Workshop](https://github.com/Quant-Grade/QG-NOVA-Workshop-) collects failures worth reproducing.
@@ -43,7 +43,7 @@ A player takes a lantern. The world remembers. The reply goes missing. Play *Lan
 
 ## How I work
 
-I set the research questions, design the systems and decide what passes review. I direct AI agents through implementation, testing and documentation. The field guide distinguishes design records, source inspections and historical runs. The public exercises let you test individual decisions with small inputs. I keep operational data, private infrastructure and trading logic out of the walkthroughs.
+I set the research questions, design the systems and decide what passes review. I direct AI agents through implementation, testing and documentation. The [field guide](projects/README.md) distinguishes design records, source inspections and historical runs. The public exercises let you test individual decisions with small inputs. I keep operational data, private infrastructure and trading logic out of the walkthroughs.
 
 For a business workflow, start with **[Private Intelligence](https://github.com/Quant-Grade/QG-Private-Intelligence-)**. Two workers receive the same invoice. Before talking about models, I want to know who can create the draft, who can correct it and how we recover an interrupted write.
 

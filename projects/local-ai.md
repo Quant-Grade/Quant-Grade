@@ -2,9 +2,9 @@
 
 # Private Intelligence
 
-**[Open Private Intelligence](https://github.com/Quant-Grade/QG-Private-Intelligence-)** · Pilot design and synthetic workflow study · no client data
+**[Open Private Intelligence](https://github.com/Quant-Grade/QG-Private-Intelligence-)** · [Short example](#try-the-example)
 
-Try two documents with the same identifier and total but different line items. A check limited to identity and amount cannot distinguish them. A pilot needs an agreed rule for revisions before real documents enter it.
+**In the repository** · Submit the same issuer and invoice number twice with different line items that add to the same total. The second arrival looks like a duplicate to this exercise. The short example below isolates the unique reservation.
 
 ## What a pilot has to earn
 

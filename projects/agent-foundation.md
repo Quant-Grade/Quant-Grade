@@ -2,9 +2,9 @@
 
 # Agent Foundation
 
-**[Open Agent Foundation](https://github.com/Quant-Grade/QG-Agent-Foundation)** · Implemented foundation · restart exercise
+**[Open Agent Foundation](https://github.com/Quant-Grade/QG-Agent-Foundation)** · [Short example](#try-the-example)
 
-Change the words under the same document title. Then restore them and retry a committed turn. The first path should block reuse. The second should find the receipt.
+**In the repository** · Compare **Edited checklist** with **New revision**. The same title can survive either change. The smaller example below checks three citations against one title.
 
 ## The smallest useful restart
 

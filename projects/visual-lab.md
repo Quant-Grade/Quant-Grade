@@ -2,9 +2,9 @@
 
 # Visual Lab
 
-**[Open Visual Lab](https://github.com/Quant-Grade/QG-Visual-Lab-)** · Read-only reporting design · offline scoring exercise
+**[Open Visual Lab](https://github.com/Quant-Grade/QG-Visual-Lab-)** · [Short example](#try-the-example)
 
-Compare a quiet desk with a flat desk. Only one can report an average of zero. Now ask whether both displays tell you how many attempts qualified.
+**In the repository** · Compare a quiet desk with a flat desk. Only the second has a numeric mean. The scored counts in the historical display below describe sample size, independent of performance.
 
 ## How a scoreboard can mislead
 

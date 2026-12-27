@@ -2,9 +2,9 @@
 
 # Control Center
 
-**[Open Control Center](https://github.com/Quant-Grade/QG-Control-Center)** · Terminal implementation · fictional observations
+**[Open Control Center](https://github.com/Quant-Grade/QG-Control-Center)** · [Short example](#try-the-example)
 
-Compare a sealed result with a dead worker and a timed-out scan. The last case needs another observation before the operator can draw a conclusion.
+**In the repository** · Switch between **Worker gone**, **Sealed result** and **Timeout**. The guide example below focuses on a different distinction, whether the source was a rehearsal.
 
 ## What the operator sees when evidence is missing
 

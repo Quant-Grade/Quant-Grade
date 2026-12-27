@@ -8,7 +8,7 @@ I start with a failure I can reproduce. A gap in a chart, a reply that never cam
 
 **Follow a problem across projects**
 
-These are reading routes. Each linked study stands on its own. The repository links open full public exercises, while the compact examples live here in the guide.
+These are reading routes. Each linked study stands on its own. Use **Repo** to open a standalone project with its own cases and tests. Each study also has a short Python example you can run from this guide. The two exercises may use different data or test different parts of the design.
 
 - **Can I trust this minute?** [Collect candles](candleforge.md) → [replay late trades](cryptosystems.md) → [check the price path](auction-atlas.md) → [settle a paper account](paper-100.md).
 - **Can another agent take over?** [Identify the revision](agent-foundation.md) → [recover a handoff](cub-exchange.md) → [review the work](cub-team.md) → [check the operator display](control-center.md).

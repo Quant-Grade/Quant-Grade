@@ -2,9 +2,9 @@
 
 # CandleForge
 
-**[Open CandleForge](https://github.com/Quant-Grade/QG-CandleForge-)** · Collection system · runnable CSV auditor
+**[Open CandleForge](https://github.com/Quant-Grade/QG-CandleForge-)** · [Short example](#try-the-example)
 
-Treat a venue with no trades separately from a failed download. An expected calendar finds missing observations. Only the venue contract and independent evidence can explain their absence.
+**In the repository** · A 24-minute window on two exchanges has 48 expected records. Repair seven holes and inspect the disputed South close. The short example below isolates one gap on a single timeline.
 
 ## Download the holes, then prove they closed
 

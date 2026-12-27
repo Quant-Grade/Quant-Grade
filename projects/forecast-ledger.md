@@ -2,15 +2,15 @@
 
 # NOVA Market Ledger
 
-**[Open NOVA Market Ledger](https://github.com/Quant-Grade/G-NOVA-Market-Ledger-)** · Research ledger · synthetic event sequences
+**[Open NOVA Market Ledger](https://github.com/Quant-Grade/G-NOVA-Market-Ledger-)** · [Short example](#try-the-example)
 
-Move the target earlier without changing the event vocabulary. Compare a partial path at the deadline with one that still has time left.
+**In the repository** · The full replay stops at **Target too early** if the target appears before confirmation. It reserves **Partial** for a started sequence that remains unfinished at expiry. The short example below uses “partial” for any target before confirmation.
 
 ## Review the call as it was written
 
 The ledger pairs an original conditional statement with a later observation. It retains the recording time, the latest eligible input, the trigger, the invalidation rule and the deadline. That makes a deceptively simple question answerable. Was the call already on record when the event occurred?
 
-![Condition set → Target first → Partial only](../art/forecast-ledger.svg)
+![Short example only. A target before confirmation returns partial.](../art/forecast-ledger.svg)
 
 ## An example where order changes the answer
 

@@ -2,9 +2,9 @@
 
 # Mission Kernel
 
-**[Open Mission Kernel](https://github.com/Quant-Grade/QG-Mission-Kernel-)** · Historical endurance evidence · isolated test scope
+**[Open Mission Kernel](https://github.com/Quant-Grade/QG-Mission-Kernel-)** · [Short example](#try-the-example)
 
-Introduce a duplicate receipt. An exact replay and a different decision under the same identifier should produce different outcomes.
+**In the repository** · Compare **Retry** with **Changed receipt**. Repeating a decision is different from assigning a second meaning to its identifier.
 
 ## A correct refusal can be a passing result
 

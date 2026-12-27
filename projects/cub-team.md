@@ -2,9 +2,9 @@
 
 # Cub Team
 
-**[Open Cub Team](https://github.com/Quant-Grade/QG-Cub-Team-)** · Coordination software · review simulation
+**[Open Cub Team](https://github.com/Quant-Grade/QG-Cub-Team-)** · [Short example](#try-the-example)
 
-Keep the approval intact and change the patch. Requiring another review protects the original reviewer from silently approving a later edit.
+**In the repository** · Leave the review untouched and change the submitted patch afterward. Check which version the lead can accept.
 
 ## Who signs off on which version?
 

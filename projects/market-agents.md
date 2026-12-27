@@ -2,9 +2,9 @@
 
 # Market Agents
 
-**[Open Market Agents](https://github.com/Quant-Grade/QG-Market-Agents-)** · Research bridge and recorded paper trial · synthetic cost model
+**[Open Market Agents](https://github.com/Quant-Grade/QG-Market-Agents-)** · [Short example](#try-the-example)
 
-Hold the price path fixed and raise only the costs. Check which term changes sign. Then remove a required observation and look for a score that should never have been assigned.
+**In the repository** · Hold the three synthetic closes fixed and change only the fees on a long position. The decimal example below uses a separate recorded short.
 
 ## A proposal is only the beginning
 
@@ -16,7 +16,7 @@ The research bridge separates observations, a specialist’s interpretation and 
 
 A proposal is attached to a committed evidence snapshot. Before advancing a paper account, the simulator checks the cutoff, the required sources and whether the proposed geometry makes sense. Confirmed subsequent observations determine what happened. A missing observation can leave a gap that prevents scoring. A later explanation cannot fill that gap.
 
-One recorded paper experiment survived a restart and reached its time limit after five bars. Its gross gain was 1.280436 simulated units. The recorded fees were 1.516711 units. The resulting loss of 0.236275 is a useful example of why a correct directional read and positive net economics are separate questions.
+One recorded short paper experiment survived a restart and reached its time limit after five bars. Its gross gain was 1.280436 simulated units. The recorded fees were 1.516711 units. The resulting loss of 0.236275 is a useful example of why a correct directional read and positive net economics are separate questions.
 
 | Component | What to check |
 | --- | --- |

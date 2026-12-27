@@ -2,11 +2,9 @@
 
 # Paper 100
 
-**[Open Paper 100](https://github.com/Quant-Grade/QG-Paper-100)** · Historical replay and separate forward trial · synthetic clock
+**[Open Paper 100](https://github.com/Quant-Grade/QG-Paper-100)** · [Short example](#try-the-example)
 
-At minute 27 the outcome exists. Move the clock to 29 without changing prices. The extra two minutes change eligibility for every account, including the ten that skipped entry.
-
-The numbers below describe different runs. The browser clock uses synthetic accounts, the historical replay audits accounting and the forward trial checks what arrived after it began.
+**In the repository** · The demo counts eligible updates. At minute 27 it reports 90 fills and zero updates. At minute 29 it reports the same 90 fills and 100 eligible updates. The historical replay and forward trial below are separate experiments.
 
 ## An account for each experiment
 
@@ -32,7 +30,7 @@ A small prospective exercise carried over learned state while resetting simulate
 
 ## Try the example
 
-A synthetic outcome ends at minute 27. Its final input arrives two minutes later. Try updating the model at both times. This standalone Python example uses sample inputs and runs offline.
+A synthetic outcome ends at minute 27. Its final input arrives two minutes later. Check eligibility at both times. This standalone Python example uses sample inputs and runs offline.
 
 [Read the source](../examples/paper-100.py) · [Run all 27 examples](../examples/README.md)
 

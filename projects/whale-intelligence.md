@@ -2,9 +2,9 @@
 
 # Whale Intelligence
 
-**[Open Whale Intelligence](https://github.com/Quant-Grade/QG-Whale-Intelligence)** · Historical collection and recovery records · synthetic chain
+**[Open Whale Intelligence](https://github.com/Quant-Grade/QG-Whale-Intelligence)** · [Short example](#try-the-example)
 
-Keep the three heights occupied and swap one identity. A height-only completeness check still passes. The parent and identity checks reveal the break.
+**In the repository** · Keep the three heights in place and replace the middle block. Check the identity and parent links. The guide example below compares block identities at two heights only.
 
 ## One transaction, several accounts of it
 
